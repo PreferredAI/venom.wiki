@@ -1,4 +1,4 @@
-Our getting started guide will be based of the examples in our [Examples](https://github.com/PreferredAI/venom-examples).
+Our getting started guide will be based off the examples in our [Examples](https://github.com/PreferredAI/venom-examples) repository.
 For a better experience, we recommend you to clone this repository to your local machine.
 
 ### With Git

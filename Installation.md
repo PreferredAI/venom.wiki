@@ -1,5 +1,3 @@
-# Installing Venom
-
 ## Add a dependency to your existing project
 If you already have a project then just add Venom as a dependency to your pom.xml:
 ```xml

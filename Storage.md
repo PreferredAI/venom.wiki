@@ -11,7 +11,7 @@ ai.preferred.venom.storage.MysqlFileManager
 ```
 
 ### Information storage
-Information storage stores the information extracted from a web page and is often structured and clean. For example, the information of this [book](http://books.toscrape.com/catalogue/a-light-in-the-attic_1000/index.html) can be store in this format:
+Information storage stores the information extracted from a web page and is often structured and clean. For example, the information of this [book](http://books.toscrape.com/catalogue/a-light-in-the-attic_1000/index.html) can be stored in this format:
 * Title = "A Light in the Attic"
 * Price = 51.77
 * Tax = 0.00

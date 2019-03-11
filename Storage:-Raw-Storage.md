@@ -14,7 +14,7 @@ To get started on using FileManager, we need to do a few basic steps:
 ___
 
 ### 1. Create a Fetcher with FileManager (ListingCrawler.java)
-Instead of an empty builder, we have to set the FileManager we would like to use when building the Fetcher. Let's change **createFetcher()** a little to take in an additional parameter caleld FileManager, like this:
+Instead of an empty builder, we have to set the FileManager we would like to use when building the Fetcher. Let's change **createFetcher()** a little to take in an additional parameter caleld fileManager, like this:
 
 ```java
   private static Fetcher createFetcher(FileManager fileManager) {

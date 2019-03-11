@@ -99,14 +99,14 @@ In order to run the application, we will need a main method.
 ```
 In the method above, we create the Fetcher and the Crawler. It is essential that you remember to call the method **start()** on the Crawler, if not the crawler will not process any requests.
 
-To submit a request, we pass this three lines:
+To submit a request, we pass these three lines:
 ```java
       // pass in URL and handler
       final Request request = new VRequest(URL);
       final Handler handler = new SingleHandler();
       crawler.getScheduler().add(request, handler);
 ```
-We create a Request with the url and a Handler to handle the response. We then schedule the request using **getScheduler().add()**, telling it to send the response to the selected handler.
+We create a Request with the url and a Handler to handle the response. We then schedule the request using **getScheduler().add()**, attaching a handler to handle the response.
 
 ## Congratulations
-Now you have created a crawler you can run to obtain your current IP address.
+Now you have learnt to created a crawler and fetcher which you can specify different options and you can now run this to obtain your current IP address.

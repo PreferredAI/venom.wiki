@@ -13,6 +13,7 @@ To get started on crawling, we need to do a few basic steps:
 2. Create a Crawler (SingleCrawler.java)
 3. Create a Handler (SingleHandler.java)
 4. Submit the request (SingleCrawler.java)
+___
 
 ### 1. Create a Fetcher (SingleCrawler.java)
 In today's example, we will create a AsyncFetcher. The AsyncFetcher is similar to a web client or browser, which will go to a given URL and obtain the specified page.
@@ -33,7 +34,7 @@ Or alternatively, if you need more control of the options you can use this.
   }
 ```
 There are tons of options in the builder, for a list of options you can set check out the [Documentation](https://static.javadoc.io/ai.preferred/venom/4.1.3/ai/preferred/venom/fetcher/AsyncFetcher.Builder.html)
-
+___
 
 ### 2. Create a Crawler (SingleCrawler.java)
 The Crawler is the brain behind the process, it will control the sleep time, retries and handle the returns from the fetcher.
@@ -48,7 +49,7 @@ Let's make a method to create a Crawler that takes a Fetcher.
   }
 ```
 Of course, similar to the fetcher, the builder in the Crawler has tons of options, to check them out visit our [Documentation](https://static.javadoc.io/ai.preferred/venom/4.1.3/ai/preferred/venom/Crawler.Builder.html).
-
+___
 
 ### 3. Create a Handler (SingleHandler.java)
 The Handler processes the response from the page you requested, handles how the information is being stored and whether more requests should be scheduled. The handle method is automatically called when there is a response received from your request.
@@ -80,7 +81,7 @@ What this handler does is to print the _content type_ of the page we requested, 
 ```
 
 There are a few notable functions available such as **response.getHtml()**, which will get the HTML source of the web page you requested and **response.getJsoup()** which returns a jsoup document that you can use CSS selectors for querying. More about jsoup can be found at [jsoup's cookbook](https://jsoup.org/cookbook/) on Extracting data.
-
+___
 
 ### 4. Submit the request (SingleCrawler.java)
 In order to run the application, we will need a main method.

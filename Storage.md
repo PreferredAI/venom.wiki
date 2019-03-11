@@ -18,4 +18,6 @@ Information storage stores the information extracted from a web page and is ofte
 * Stock = 0
 * UPC = "a897fe39b1053632"
 
+For this purpose, you can use any storage engine (database). Some examples of databases include: MariaDB, MongoDB, MySQL, PostgreSQL. You may also use Object/Relational Mapping (ORM) frameworks such as Java Persistence API or [Hibernate](http://hibernate.org/) to simplify your project.
+
 Check out the Wiki for the respective section for more details

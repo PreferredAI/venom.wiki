@@ -40,7 +40,7 @@ Run the class with your favourite IDE.
 You should now see the response:
 > ABOUT: Your preferred open source focused crawler for the deep web
 
-
+## Let's learn
 ### How did the magic happen?
 Let's break down what you have just done.
 
@@ -63,3 +63,6 @@ Request r = new VRequest("https://venom.preferred.ai");
 c.getScheduler().add(r, new VenomHandler());
 ```
 The request has been scheduled, and the response will be handled by VenomHandler
+
+## Congratulations
+Now you have created a your very first basic Venom crawler.

@@ -3,3 +3,6 @@
   * [Getting Started](https://github.com/PreferredAI/venom/wiki/Getting-Started)
     * [Overview](https://github.com/PreferredAI/venom/wiki/Getting-Started:-Overview)
     * [Basics](https://github.com/PreferredAI/venom/wiki/Getting-Started:-Basics)
+  * [Storage](https://github.com/PreferredAI/venom/wiki/Storage)
+    * [Raw Storage](https://github.com/PreferredAI/venom/wiki/Storage:-Raw-Storage)
+    * [Information Storage](https://github.com/PreferredAI/venom/wiki/Getting-Started:-Information-Storage)

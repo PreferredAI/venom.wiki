@@ -114,9 +114,9 @@ We need to retrieve the storage engine from the session. To do this we use **ses
     final EntityCSVStorage<Listing> csvStorage = session.get(ListingCrawler.CSV_STORAGE_KEY);
 ```
 
-We can now use it to write to the CSV file.
+We can now use it to write to the CSV file in the handler like so.
 ```java
-    new Listing("http://example.com", "Example Job", "Example Coy");
+    final Listing listing = new Listing("http://example.com", "Example Job", "Example Coy");
     csvStorage.append(listing);
 ```
 

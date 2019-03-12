@@ -24,6 +24,7 @@ Instead of an empty builder, we have to set the FileManager we would like to use
         .build();
   }
 ```
+___
 
 ### 2. Initialise MysqlFileManager (ListingCrawler.java)
 Define all the configuration for MySQL and the storage directory.

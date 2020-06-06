@@ -83,7 +83,7 @@ We then initialise a EntityCSVStorage with the type Listing with the following l
 ___
 
 ### 3. Pass the session into the Crawler (ListingCrawler.java)
-Instead of an empty builder, we have to set the session when building the Crawler using **setSession()**. Let's change **createCrawler()** a little to take in an additional parameter caleld _session_, like this:
+Instead of an empty builder, we have to set the session when building the Crawler using **setSession()**. Let's change **createCrawler()** a little to take in an additional parameter called _session_, like this:
 
 ```java
   private static Crawler createCrawler(Fetcher fetcher, Session session) {

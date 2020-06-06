@@ -33,7 +33,7 @@ Or alternatively, if you need more control of the options you can use this.
         .build();
   }
 ```
-There are tons of options in the builder, for a list of options you can set check out the [Documentation](https://static.javadoc.io/ai.preferred/venom/4.1.3/ai/preferred/venom/fetcher/AsyncFetcher.Builder.html)
+There are tons of options in the builder, for a list of options you can set check out the [Documentation](https://static.javadoc.io/ai.preferred/venom/latest/ai/preferred/venom/fetcher/AsyncFetcher.Builder.html)
 ___
 
 ### 2. Create a Crawler (SingleCrawler.java)
@@ -48,7 +48,7 @@ Let's make a method to create a Crawler that takes a Fetcher.
         .build();
   }
 ```
-Of course, similar to the fetcher, the builder in the Crawler has tons of options, to check them out visit our [Documentation](https://static.javadoc.io/ai.preferred/venom/4.1.3/ai/preferred/venom/Crawler.Builder.html).
+Of course, similar to the fetcher, the builder in the Crawler has tons of options, to check them out visit our [Documentation](https://static.javadoc.io/ai.preferred/venom/latest/ai/preferred/venom/Crawler.Builder.html).
 ___
 
 ### 3. Create a Handler (SingleHandler.java)
